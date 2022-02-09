@@ -21,7 +21,7 @@
 -Test pub ID 169 , test Banner ad unit:14688 ,test video ad unit:14687
 ### Disable ATS
 Disable ATS in your iOS project
-![image](https://gitlab.com/devsdklemma/lemma-ios-sdk/-/wikis/uploads/8262a1a24ce80c8281ba3c4aae50dab6/image.png)
+![image](https://user-images.githubusercontent.com/48747866/153257543-edb96eb8-d965-4fd2-b782-267a9e58a5f8.png)
 
 ## Banner Ads
 ```
