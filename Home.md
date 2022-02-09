@@ -11,7 +11,6 @@
 > This version supports only local integration
 2. Run `Pub get`
 
-> Current version only supports iOS
 
 ### Pre-requisite
 - Flutter setup
