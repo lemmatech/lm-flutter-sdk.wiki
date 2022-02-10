@@ -60,8 +60,8 @@ dependencies {
 ```
   void _loadAd() {
     AdRequest request = AdRequest(
-        publisherId: "<PUB_ID>",
-        adunitId: "<AD_UNIT_ID>");
+        publisherId: "169",
+        adunitId: "14688",serverURL: "http://ads.lemmatechnologies.com/lemma/servad");
     // request.switchToVideo = true;
     _bannerAd = BannerAd(
         size: AdSize(width: 320, height: 50),
@@ -89,9 +89,9 @@ dependencies {
   void _createInterstitialAd() {
     InterstitialAd.load(
         request: AdRequest(
-            publisherId: "12",
-            adunitId: "12",
-            serverURL: "https://sampleads.free.beeceptor.com/display"),
+            publisherId: "169",
+            adunitId: "14687",
+            serverURL: "http://ads.lemmatechnologies.com/lemma/servad"),
         adLoadCallback: InterstitialAdLoadCallback(
           onAdLoaded: (InterstitialAd ad) {
             print('$ad loaded');
