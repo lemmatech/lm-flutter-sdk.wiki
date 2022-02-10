@@ -27,6 +27,9 @@ Disable ATS in your iOS project
 ![image](https://user-images.githubusercontent.com/48747866/153257543-edb96eb8-d965-4fd2-b782-267a9e58a5f8.png)
 
 ### Android
+* Android Studio Version 3.2.0 or higher.
+* Target Android API level 19 or higher.
+
 ## Dependencies
 #### Add dependencies in Apps gradle file
 ```
