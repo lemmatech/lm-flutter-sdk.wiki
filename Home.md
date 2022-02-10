@@ -14,12 +14,14 @@
 
 ### Pre-requisite
 - Flutter setup
+- Add below Platform-specific Dependencies
+-- use Test pub ID 169, test Banner ad unit:14688,test video ad unit:14687 for testing. 
 
 ### iOS
 - Xcode 12.0 & above 
 - iOS version 9 & above
 - Publisher Id, Ad unit & ad size(Please contact account manager for same)
--Test pub ID 169 , test Banner ad unit:14688 ,test video ad unit:14687
+
 ### Disable ATS
 Disable ATS in your iOS project
 ![image](https://user-images.githubusercontent.com/48747866/153257543-edb96eb8-d965-4fd2-b782-267a9e58a5f8.png)
