@@ -14,6 +14,8 @@
 
 ### Pre-requisite
 - Flutter setup
+
+### iOS
 - Xcode 12.0 & above 
 - iOS version 9 & above
 - Publisher Id, Ad unit & ad size(Please contact account manager for same)
@@ -21,6 +23,33 @@
 ### Disable ATS
 Disable ATS in your iOS project
 ![image](https://user-images.githubusercontent.com/48747866/153257543-edb96eb8-d965-4fd2-b782-267a9e58a5f8.png)
+
+### Android
+## Dependencies
+#### Add dependencies in Apps gradle file
+```
+repositories {
+    mavenCentral()
+    maven {
+        url "https://jitpack.io"
+    }
+}
+
+dependencies {
+    implementation 'com.squareup.okhttp3:okhttp:3.11.0'
+    implementation 'com.squareup.tape2:tape:2.0.0-beta1'
+    implementation 'com.liulishuo.filedownloader:library:1.7.5'
+    implementation 'com.squareup.picasso:picasso:2.5.2'
+    implementation 'com.google.code.gson:gson:2.8.5'
+}
+``` 
+
+#### Add permissions in your apps `AndroidManifest.xml` file.
+```
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+```
 
 ## Banner Ads
 ```
