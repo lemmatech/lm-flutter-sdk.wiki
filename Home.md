@@ -15,7 +15,8 @@
 ### Pre-requisite
 - Flutter setup
 - Add below Platform-specific Dependencies
--- use Test pub ID 169, test Banner ad unit:14688,test video ad unit:14687 for testing. 
+- use Test pub ID 169, test Banner ad unit:14688,test video ad unit:14687 for testing. 
+-serverURL: "http://ads.lemmatechnologies.com/lemma/servad"
 
 ### iOS
 - Xcode 12.0 & above 
